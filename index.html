@@ -6,28 +6,19 @@
 
     <meta charset="UTF-8">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>Palpites do Dia</title>
 
-    <meta
-        name="description"
-        content="Confira 10 milhares de 4 dígitos geradas aleatoriamente no Palpites do Dia."
-    >
+    <meta name="description"
+          content="Confira os palpites do dia com 10 milhares de 4 dígitos geradas aleatoriamente.">
 
-    <meta
-        name="robots"
-        content="index, follow"
-    >
+    <meta name="robots"
+          content="index, follow">
 
-    <!-- Permissão para Clipboard quando suportada pelo navegador -->
-    <meta
-        http-equiv="Permissions-Policy"
-        content="clipboard-read=(self), clipboard-write=(self)"
-    >
+    <meta http-equiv="Permissions-Policy"
+          content="clipboard-read=(self), clipboard-write=(self)">
 
     <style>
 
@@ -54,25 +45,19 @@
 
             min-height: 100vh;
 
-            /*
-             * Permite seleção de texto.
-             */
             user-select: text;
             -webkit-user-select: text;
             -moz-user-select: text;
-            -ms-user-select: text;
 
-            /*
-             * Melhora o toque em celulares.
-             */
             -webkit-touch-callout: default;
+
             touch-action: manipulation;
         }
 
 
-        /*
-         * TOPO
-         */
+        /* ================================
+           TOPO
+        ================================= */
 
         .topo {
 
@@ -90,6 +75,7 @@
             padding: 30px 15px;
         }
 
+
         .topo h1 {
 
             font-size: 32px;
@@ -99,6 +85,7 @@
             margin-bottom: 8px;
         }
 
+
         .topo p {
 
             font-size: 15px;
@@ -107,9 +94,9 @@
         }
 
 
-        /*
-         * CONTAINER
-         */
+        /* ================================
+           CONTAINER
+        ================================= */
 
         .container {
 
@@ -123,9 +110,9 @@
         }
 
 
-        /*
-         * BOTÕES
-         */
+        /* ================================
+           BOTÕES
+        ================================= */
 
         .botoes {
 
@@ -136,11 +123,12 @@
             margin-bottom: 20px;
         }
 
+
         button {
 
             flex: 1;
 
-            border: 0;
+            border: none;
 
             border-radius: 10px;
 
@@ -153,24 +141,20 @@
             cursor: pointer;
 
             transition: .2s;
-
-            /*
-             * Permite seleção/cópia do texto
-             * do botão quando necessário.
-             */
-            user-select: text;
-            -webkit-user-select: text;
         }
+
 
         button:hover {
 
             transform: translateY(-2px);
         }
 
+
         button:active {
 
             transform: scale(.98);
         }
+
 
         .gerar {
 
@@ -179,12 +163,14 @@
             color: white;
         }
 
+
         .copiar {
 
             background: #374151;
 
             color: white;
         }
+
 
         .whatsapp {
 
@@ -194,9 +180,9 @@
         }
 
 
-        /*
-         * STATUS
-         */
+        /* ================================
+           STATUS
+        ================================= */
 
         .status {
 
@@ -213,9 +199,9 @@
         }
 
 
-        /*
-         * CAIXA DOS PALPITES
-         */
+        /* ================================
+           CAIXA DOS PALPITES
+        ================================= */
 
         .palpites-box {
 
@@ -229,6 +215,7 @@
                 0 5px 20px
                 rgba(0,0,0,.08);
         }
+
 
         .titulo-palpites {
 
@@ -245,7 +232,8 @@
         /*
          * 5 COLUNAS
          *
-         * 10 números = 2 linhas
+         * Os 10 números aparecem
+         * em 2 linhas de 5.
          */
 
         .palpites {
@@ -258,10 +246,6 @@
             gap: 10px;
         }
 
-
-        /*
-         * MILHAR
-         */
 
         .milhar {
 
@@ -281,22 +265,13 @@
 
             letter-spacing: 1px;
 
-            /*
-             * PERMITE COPIAR O NÚMERO
-             */
-
             user-select: text;
+
             -webkit-user-select: text;
-            -moz-user-select: text;
 
             cursor: text;
-
-            /*
-             * Permite toque prolongado
-             * no celular.
-             */
-            -webkit-touch-callout: default;
         }
+
 
         .milhar::selection {
 
@@ -305,17 +280,10 @@
             color: white;
         }
 
-        .milhar::-moz-selection {
 
-            background: #2563eb;
-
-            color: white;
-        }
-
-
-        /*
-         * SITES
-         */
+        /* ================================
+           SITES
+        ================================= */
 
         .sites-box {
 
@@ -332,6 +300,7 @@
                 rgba(0,0,0,.08);
         }
 
+
         .sites-box h2 {
 
             text-align: center;
@@ -341,6 +310,7 @@
             font-size: 20px;
         }
 
+
         .sites {
 
             display: flex;
@@ -349,6 +319,7 @@
 
             gap: 10px;
         }
+
 
         .site {
 
@@ -370,14 +341,11 @@
 
             font-weight: bold;
 
-            /*
-             * Links podem ser selecionados/copied.
-             */
             user-select: text;
-            -webkit-user-select: text;
 
-            cursor: pointer;
+            -webkit-user-select: text;
         }
+
 
         .site:hover {
 
@@ -385,9 +353,9 @@
         }
 
 
-        /*
-         * RODAPÉ
-         */
+        /* ================================
+           RODAPÉ
+        ================================= */
 
         footer {
 
@@ -400,23 +368,14 @@
             padding: 25px 10px;
 
             user-select: text;
+
             -webkit-user-select: text;
         }
 
 
-        /*
-         * CANVAS
-         */
-
-        #canvas {
-
-            display: none;
-        }
-
-
-        /*
-         * CELULAR
-         */
+        /* ================================
+           MOBILE
+        ================================= */
 
         @media (max-width: 600px) {
 
@@ -425,25 +384,30 @@
                 font-size: 26px;
             }
 
+
             .container {
 
                 padding: 0 10px;
             }
+
 
             .botoes {
 
                 flex-direction: column;
             }
 
+
             .palpites-box {
 
                 padding: 12px;
             }
 
+
             .palpites {
 
                 gap: 6px;
             }
+
 
             .milhar {
 
@@ -451,6 +415,7 @@
 
                 padding: 12px 2px;
             }
+
         }
 
     </style>
@@ -460,6 +425,10 @@
 
 <body>
 
+
+    <!-- ================================
+         TOPO
+    ================================= -->
 
     <header class="topo">
 
@@ -477,14 +446,17 @@
     <main class="container">
 
 
+        <!-- ================================
+             BOTÕES
+        ================================= -->
+
         <div class="botoes">
 
 
             <button
                 type="button"
                 class="gerar"
-                onclick="gerarPalpites()"
-            >
+                onclick="gerarPalpites()">
 
                 🎲 NOVOS PALPITES
 
@@ -494,8 +466,7 @@
             <button
                 type="button"
                 class="copiar"
-                onclick="copiarPalpites()"
-            >
+                onclick="copiarPalpites()">
 
                 📋 COPIAR
 
@@ -505,8 +476,7 @@
             <button
                 type="button"
                 class="whatsapp"
-                onclick="compartilharWhatsApp()"
-            >
+                onclick="compartilharWhatsApp()">
 
                 🟢 WHATSAPP
 
@@ -516,15 +486,20 @@
         </div>
 
 
+        <!-- STATUS -->
+
         <div
             class="status"
-            id="status"
-        >
+            id="status">
 
             10 palpites gerados aleatoriamente.
 
         </div>
 
+
+        <!-- ================================
+             PALPITES
+        ================================= -->
 
         <section class="palpites-box">
 
@@ -538,12 +513,17 @@
 
             <div
                 class="palpites"
-                id="palpites"
-            ></div>
+                id="palpites">
+
+            </div>
 
 
         </section>
 
+
+        <!-- ================================
+             SITES
+        ================================= -->
 
         <section class="sites-box">
 
@@ -555,8 +535,9 @@
 
             <div
                 class="sites"
-                id="sites"
-            ></div>
+                id="sites">
+
+            </div>
 
 
         </section>
@@ -565,8 +546,9 @@
     </main>
 
 
-    <canvas id="canvas"></canvas>
-
+    <!-- ================================
+         RODAPÉ
+    ================================= -->
 
     <footer>
 
@@ -615,13 +597,14 @@ let palpitesAtuais = [];
 
 /*
 ==================================================
-EMBARALHAR
+EMBARALHAR ARRAY
 ==================================================
 */
 
 function embaralhar(array) {
 
     const novoArray = [...array];
+
 
     for (
         let i = novoArray.length - 1;
@@ -634,6 +617,7 @@ function embaralhar(array) {
                 Math.random() * (i + 1)
             );
 
+
         [
             novoArray[i],
             novoArray[j]
@@ -645,6 +629,7 @@ function embaralhar(array) {
 
     }
 
+
     return novoArray;
 
 }
@@ -653,7 +638,7 @@ function embaralhar(array) {
 
 /*
 ==================================================
-GERAR EXATAMENTE 10 MILHARES
+GERAR 10 MILHARES
 ==================================================
 */
 
@@ -662,7 +647,14 @@ function gerar10Milhares() {
     const numeros = new Set();
 
 
-    while (numeros.size < 10) {
+    /*
+     * Gera exatamente 10 números
+     * diferentes.
+     */
+
+    while (
+        numeros.size < 10
+    ) {
 
         const numero =
             Math.floor(
@@ -680,7 +672,9 @@ function gerar10Milhares() {
     }
 
 
-    return Array.from(numeros);
+    return embaralhar(
+        Array.from(numeros)
+    );
 
 }
 
@@ -717,18 +711,13 @@ function mostrarPalpites() {
                 "milhar";
 
 
-            /*
-             * IMPORTANTE:
-             * textContent deixa o número
-             * como texto normal, permitindo
-             * seleção e cópia.
-             */
-
             div.textContent =
                 numero;
 
 
-            area.appendChild(div);
+            area.appendChild(
+                div
+            );
 
         }
     );
@@ -739,7 +728,7 @@ function mostrarPalpites() {
 
 /*
 ==================================================
-MOSTRAR SITES ALEATORIAMENTE
+MOSTRAR SITES
 ==================================================
 */
 
@@ -754,8 +743,15 @@ function mostrarSites() {
     area.innerHTML = "";
 
 
+    /*
+     * Os 5 sites aparecem em
+     * ordem aleatória na página.
+     */
+
     const sitesAleatorios =
-        embaralhar(sites);
+        embaralhar(
+            sites
+        );
 
 
     sitesAleatorios.forEach(
@@ -800,7 +796,9 @@ function mostrarSites() {
                     );
 
 
-            area.appendChild(link);
+            area.appendChild(
+                link
+            );
 
         }
     );
@@ -822,17 +820,8 @@ function gerarPalpites() {
         gerar10Milhares();
 
 
-    /*
-     * Embaralha novamente a ordem.
-     */
-
-    palpitesAtuais =
-        embaralhar(
-            palpitesAtuais
-        );
-
-
     mostrarPalpites();
+
 
     mostrarSites();
 
@@ -848,35 +837,161 @@ function gerarPalpites() {
 
 /*
 ==================================================
-COPIAR PALPITES
+ESCOLHER UM SITE ALEATÓRIO
+==================================================
+*/
+
+function escolherSiteAleatorio() {
+
+    const indice =
+        Math.floor(
+            Math.random() *
+            sites.length
+        );
+
+
+    return sites[indice];
+
+}
+
+
+
+/*
+==================================================
+MONTAR MENSAGEM DO WHATSAPP
+==================================================
+*/
+
+function criarMensagemWhatsApp() {
+
+
+    /*
+     * Escolhe somente UM
+     * dos cinco sites.
+     */
+
+    const site =
+        escolherSiteAleatorio();
+
+
+    /*
+     * Título
+     */
+
+    let mensagem =
+        "Palpites do dia\n\n";
+
+
+    /*
+     * 5 linhas
+     * 2 milhares em cada linha.
+     */
+
+    for (
+        let i = 0;
+        i < 10;
+        i += 2
+    ) {
+
+        mensagem +=
+
+            palpitesAtuais[i] +
+            " " +
+            palpitesAtuais[i + 1] +
+            "\n";
+
+    }
+
+
+    /*
+     * Espaço antes do site.
+     */
+
+    mensagem +=
+        "\nvenha e acesse " +
+        site;
+
+
+    return mensagem;
+
+}
+
+
+
+/*
+==================================================
+COMPARTILHAR NO WHATSAPP
+==================================================
+*/
+
+function compartilharWhatsApp() {
+
+
+    const mensagem =
+        criarMensagemWhatsApp();
+
+
+    /*
+     * URL oficial do WhatsApp
+     * com a mensagem codificada.
+     */
+
+    const whatsappURL =
+
+        "https://wa.me/?text=" +
+
+        encodeURIComponent(
+            mensagem
+        );
+
+
+    /*
+     * Abre o WhatsApp.
+     */
+
+    window.open(
+        whatsappURL,
+        "_blank"
+    );
+
+
+    document.getElementById(
+        "status"
+    ).textContent =
+        "✅ WhatsApp aberto com os palpites.";
+
+}
+
+
+
+/*
+==================================================
+COPIAR TEXTO
 ==================================================
 */
 
 async function copiarPalpites() {
 
 
+    /*
+     * Usa o mesmo formato
+     * do compartilhamento.
+     */
+
     const texto =
-
-        "PALPITES DO DIA\n\n" +
-
-        palpitesAtuais.join(
-            " - "
-        );
+        criarMensagemWhatsApp();
 
 
     /*
-     * Primeira tentativa:
-     * Clipboard API.
+     * Clipboard API
      */
 
     try {
-
 
         if (
             navigator.clipboard &&
             window.isSecureContext
         ) {
-
 
             await navigator
                 .clipboard
@@ -888,13 +1003,12 @@ async function copiarPalpites() {
             document.getElementById(
                 "status"
             ).textContent =
-                "✅ Palpites copiados!";
+                "✅ Texto copiado!";
 
 
             return;
 
         }
-
 
     } catch (erro) {
 
@@ -905,10 +1019,8 @@ async function copiarPalpites() {
     }
 
 
-
     /*
-     * Segunda tentativa:
-     * método tradicional.
+     * Método alternativo.
      */
 
     try {
@@ -943,6 +1055,7 @@ async function copiarPalpites() {
 
         textarea.focus();
 
+
         textarea.select();
 
 
@@ -952,30 +1065,18 @@ async function copiarPalpites() {
         );
 
 
-        const sucesso =
-            document.execCommand(
-                "copy"
-            );
+        document.execCommand(
+            "copy"
+        );
 
 
         textarea.remove();
 
 
-        if (sucesso) {
-
-            document.getElementById(
-                "status"
-            ).textContent =
-                "✅ Palpites copiados!";
-
-        } else {
-
-            document.getElementById(
-                "status"
-            ).textContent =
-                "Selecione os números e use Ctrl+C.";
-
-        }
+        document.getElementById(
+            "status"
+        ).textContent =
+            "✅ Texto copiado!";
 
 
     } catch (erro) {
@@ -984,455 +1085,9 @@ async function copiarPalpites() {
         document.getElementById(
             "status"
         ).textContent =
-            "Selecione os números e use Ctrl+C.";
+            "Selecione o texto e use Ctrl+C.";
 
     }
-
-}
-
-
-
-/*
-==================================================
-ATALHO CTRL+C
-==================================================
-*/
-
-document.addEventListener(
-    "keydown",
-    function(event) {
-
-
-        /*
-         * Ctrl+C / Cmd+C
-         */
-
-        if (
-            (event.ctrlKey ||
-             event.metaKey) &&
-            event.key.toLowerCase() === "c"
-        ) {
-
-            /*
-             * Não interfere se o usuário
-             * estiver selecionando normalmente.
-             */
-
-            return;
-
-        }
-
-    }
-);
-
-
-
-/*
-==================================================
-CRIAR IMAGEM
-==================================================
-*/
-
-function criarImagem() {
-
-
-    const canvas =
-        document.getElementById(
-            "canvas"
-        );
-
-
-    const ctx =
-        canvas.getContext(
-            "2d"
-        );
-
-
-    const largura =
-        1080;
-
-
-    const altura =
-        1050;
-
-
-    canvas.width =
-        largura;
-
-
-    canvas.height =
-        altura;
-
-
-
-    /*
-     * FUNDO
-     */
-
-    ctx.fillStyle =
-        "#ffffff";
-
-
-    ctx.fillRect(
-        0,
-        0,
-        largura,
-        altura
-    );
-
-
-
-    /*
-     * CABEÇALHO
-     */
-
-    ctx.fillStyle =
-        "#111827";
-
-
-    ctx.fillRect(
-        0,
-        0,
-        largura,
-        190
-    );
-
-
-    ctx.textAlign =
-        "center";
-
-
-    ctx.fillStyle =
-        "#ffffff";
-
-
-    ctx.font =
-        "bold 55px Arial";
-
-
-    ctx.fillText(
-        "PALPITES DO DIA",
-        largura / 2,
-        75
-    );
-
-
-    ctx.font =
-        "28px Arial";
-
-
-    ctx.fillText(
-        "10 milhares de 4 dígitos",
-        largura / 2,
-        125
-    );
-
-
-
-    /*
-     * 10 MILHARES
-     * 5 COLUNAS
-     * 2 LINHAS
-     */
-
-    const larguraColuna =
-        largura / 5;
-
-
-    const inicioY =
-        250;
-
-
-    const alturaCelula =
-        115;
-
-
-    palpitesAtuais.forEach(
-        (numero, index) => {
-
-
-            const coluna =
-                index % 5;
-
-
-            const linha =
-                Math.floor(
-                    index / 5
-                );
-
-
-            const x =
-                coluna *
-                larguraColuna;
-
-
-            const y =
-                inicioY +
-                linha *
-                alturaCelula;
-
-
-            ctx.fillStyle =
-                "#f3f4f6";
-
-
-            ctx.fillRect(
-                x + 8,
-                y,
-                larguraColuna - 16,
-                90
-            );
-
-
-            ctx.fillStyle =
-                "#111827";
-
-
-            ctx.font =
-                "bold 40px Arial";
-
-
-            ctx.textAlign =
-                "center";
-
-
-            ctx.fillText(
-                numero,
-                x +
-                larguraColuna / 2,
-                y + 58
-            );
-
-        }
-    );
-
-
-
-    /*
-     * SITES
-     */
-
-    const inicioSites =
-        510;
-
-
-    ctx.fillStyle =
-        "#111827";
-
-
-    ctx.fillRect(
-        0,
-        inicioSites,
-        largura,
-        540
-    );
-
-
-    ctx.fillStyle =
-        "#ffffff";
-
-
-    ctx.font =
-        "bold 30px Arial";
-
-
-    ctx.textAlign =
-        "center";
-
-
-    ctx.fillText(
-        "ACESSE NOSSOS SITES",
-        largura / 2,
-        inicioSites + 55
-    );
-
-
-    const sitesCompartilhamento =
-        embaralhar(sites);
-
-
-    ctx.font =
-        "24px Arial";
-
-
-    sitesCompartilhamento.forEach(
-        (site, index) => {
-
-
-            const nome =
-                site
-                    .replace(
-                        "https://",
-                        ""
-                    )
-                    .replace(
-                        "www.",
-                        ""
-                    )
-                    .replace(
-                        "/",
-                        ""
-                    );
-
-
-            ctx.fillText(
-                nome,
-                largura / 2,
-                inicioSites +
-                115 +
-                index * 55
-            );
-
-        }
-    );
-
-
-    ctx.font =
-        "20px Arial";
-
-
-    ctx.fillText(
-        "Palpites gerados aleatoriamente",
-        largura / 2,
-        inicioSites + 420
-    );
-
-
-    return canvas;
-
-}
-
-
-
-/*
-==================================================
-COMPARTILHAR NO WHATSAPP
-==================================================
-*/
-
-async function compartilharWhatsApp() {
-
-
-    const canvas =
-        criarImagem();
-
-
-    canvas.toBlob(
-        async function(blob) {
-
-
-            const arquivo =
-                new File(
-                    [blob],
-                    "palpites-do-dia.png",
-                    {
-                        type:
-                            "image/png"
-                    }
-                );
-
-
-            /*
-             * COMPARTILHAMENTO NATIVO
-             */
-
-            if (
-                navigator.share &&
-                navigator.canShare &&
-                navigator.canShare({
-                    files: [arquivo]
-                })
-            ) {
-
-
-                try {
-
-
-                    await navigator.share({
-
-                        title:
-                            "Palpites do Dia",
-
-                        text:
-                            "PALPITES DO DIA",
-
-                        files:
-                            [arquivo]
-
-                    });
-
-
-                    document.getElementById(
-                        "status"
-                    ).textContent =
-                        "✅ Compartilhamento aberto.";
-
-
-                    return;
-
-
-                } catch (erro) {
-
-
-                    console.log(
-                        "Compartilhamento cancelado."
-                    );
-
-                }
-
-            }
-
-
-
-            /*
-             * FALLBACK PARA WHATSAPP
-             */
-
-            const sitesAleatorios =
-                embaralhar(sites);
-
-
-            const mensagem =
-
-                "PALPITES DO DIA\n\n" +
-
-                palpitesAtuais.join(
-                    " - "
-                ) +
-
-                "\n\n" +
-
-                "ACESSE NOSSOS SITES:\n\n" +
-
-                sitesAleatorios.join(
-                    "\n"
-                );
-
-
-            const whatsappURL =
-
-                "https://wa.me/?text=" +
-
-                encodeURIComponent(
-                    mensagem
-                );
-
-
-            window.open(
-                whatsappURL,
-                "_blank"
-            );
-
-
-            document.getElementById(
-                "status"
-            ).textContent =
-                "✅ WhatsApp aberto.";
-
-        },
-
-        "image/png"
-    );
 
 }
 
@@ -1453,7 +1108,7 @@ document.getElementById(
 
 /*
 ==================================================
-INICIAR
+INICIALIZAR
 ==================================================
 */
 
